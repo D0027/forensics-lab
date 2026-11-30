@@ -1,0 +1,8 @@
+{
+  "test_acc": 0.9768,
+  "test_auc": 0.99808444,
+  "epochs": 6,
+  "train_size": 40000,
+  "test_size": 10000,
+  "dataset": "CIFAKE"
+}
