@@ -5,7 +5,6 @@
 ![demo](assets/demo.gif)
 <!-- Replace with a GIF: upload image -> verdict -> heatmap -> Robustness tab -->
 
-**Live demo:** _add your Streamlit Cloud / Hugging Face Spaces link here_
 
 ---
 
